@@ -1,33 +1,39 @@
 {
   "schema": "T5_STATSAPI_GITHUB_INDEX_V5",
-  "generated_at_utc": "2026-11-30T17:04:19.256Z",
-  "base_operating_date": "2026-11-30",
-  "state": "QUOTA_PAUSED",
+  "generated_at_utc": "2026-12-01T18:28:04.874Z",
+  "base_operating_date": "2026-12-01",
+  "state": "CONTINUATION_REQUIRED",
   "outputs": [
     {
-      "operating_date": "2026-11-30",
-      "filename": "data/2026-11-30.json",
-      "fixture_count": 43,
-      "enriched_count": 43,
+      "operating_date": "2026-12-01",
+      "filename": "data/2026-12-01.json",
+      "fixture_count": 108,
+      "enriched_count": 108,
       "state": "COMPLETE",
-      "source_reuse": "MONTHLY_QUOTA_FALLBACK_NO_FRESH_MANIFEST",
       "validation": {
         "schema_ok": true,
         "operating_date_ok": true,
         "snapshot_state_ok": true,
-        "expected_fixture_count": 43,
-        "actual_fixture_count": 43,
-        "expected_enriched_count": 43,
-        "actual_enriched_count": 43,
+        "expected_fixture_count": 108,
+        "actual_fixture_count": 108,
+        "expected_enriched_count": 108,
+        "actual_enriched_count": 108,
         "incomplete_enriched_count": 0,
-        "unique_fixture_count": 43,
-        "unique_enriched_count": 43,
+        "unique_fixture_count": 108,
+        "unique_enriched_count": 108,
         "missing_team_count": 0,
         "orphan_enriched_count": 0,
-        "byte_size": 3095133,
-        "sha256": "7f22a632c19b6607f213ff6291feae415a27ac1aa47a31abe76b787fae8a2507",
+        "byte_size": 7763826,
+        "sha256": "02c3f76722bb6dbd5221bb5b21edc369144e37ebc342d7be2f12bd389ea6483c",
         "state": "VALIDATED"
       }
+    },
+    {
+      "operating_date": "2026-12-02",
+      "filename": "data/2026-12-02.checkpoint.json",
+      "fixture_count": 103,
+      "enriched_count": 102,
+      "state": "CONTINUATION_REQUIRED"
     }
   ]
 }
