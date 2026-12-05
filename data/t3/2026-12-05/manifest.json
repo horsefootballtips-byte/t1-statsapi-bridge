@@ -6,14 +6,14 @@
   "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
   "source_snapshot": {
     "path": "data/2026-12-05.json",
-    "size_bytes": 31212183,
-    "sha256": "bde30c1fe0064d2464b7b296757361d6add8e367584ff04606d52a251253d7a0"
+    "size_bytes": 31989560,
+    "sha256": "96269066ac59d290df58e0c80eebfae58c3274b58fe9cdf24015d7658adad846"
   },
-  "source_fixtures": 364,
-  "source_enriched": 364,
-  "published_fixtures": 364,
-  "fixture_count": 364,
-  "batch_count": 73,
+  "source_fixtures": 373,
+  "source_enriched": 373,
+  "published_fixtures": 373,
+  "fixture_count": 373,
+  "batch_count": 75,
   "max_batch_bytes": 420000,
   "player_evidence": {
     "state": "REJECTED",
@@ -26,53 +26,52 @@
     {
       "number": 1,
       "path": "data/t3/2026-12-05/batch-0001.json",
-      "size_bytes": 398349,
-      "sha256": "369a1bab557782a8703c48630ce34f9c985ff948794dc76a73f5d77523062935",
+      "size_bytes": 400403,
+      "sha256": "a96dbc4e0df43ef133a796fe627219b2507ac8b6e24ecb2f95f880a7cad1d801",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_511293439",
-        "mt_517566428",
         "mt_208508506",
         "mt_461005489",
-        "mt_029118040"
+        "mt_735250253",
+        "mt_735250105",
+        "mt_513887842"
       ]
     },
     {
       "number": 2,
       "path": "data/t3/2026-12-05/batch-0002.json",
-      "size_bytes": 405084,
-      "sha256": "9ded8f656feb68e0677c135ee529da245cf059670bdce99e8e16753670c908cc",
+      "size_bytes": 405597,
+      "sha256": "bd9b9b439502f6898159acbb6a37e06db3c9b10d7b47a283a5df554ca65dbe03",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_735250253",
-        "mt_735250105",
-        "mt_513887842",
         "mt_984776728",
-        "mt_465499877"
+        "mt_511293439",
+        "mt_465499877",
+        "mt_517566428",
+        "mt_986900216"
       ]
     },
     {
       "number": 3,
       "path": "data/t3/2026-12-05/batch-0003.json",
-      "size_bytes": 355486,
-      "sha256": "8e0747dfa932be964298ea8d97ae880ae51f9f34bf7f80e3502b4d2abeed73e3",
+      "size_bytes": 342941,
+      "sha256": "3dae6e09d27814e52e9e8e90915cbe96b211e581e8613670f1eade6a01a32c34",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_986900216",
         "mt_155165049",
         "mt_890857744",
         "mt_378605281",
-        "mt_022058197"
+        "mt_022058197",
+        "mt_899829608"
       ]
     },
     {
       "number": 4,
       "path": "data/t3/2026-12-05/batch-0004.json",
-      "size_bytes": 413661,
-      "sha256": "3b67f3704dc6ccb48dcb95474166c2af9db12bbd33650ec99d44aa3ac25abf75",
-      "fixture_count": 4,
+      "size_bytes": 344957,
+      "sha256": "83d187aaa87067794d55b3417373448d1d1177acef69d053889b5dc9c3b5a480",
+      "fixture_count": 3,
       "fixture_ids": [
-        "mt_899829608",
         "mt_155834711",
         "mt_022911722",
         "mt_890624435"
@@ -95,8 +94,8 @@
     {
       "number": 6,
       "path": "data/t3/2026-12-05/batch-0006.json",
-      "size_bytes": 393766,
-      "sha256": "d6b95bb6d44975122c925c6274fbd70b934e6dcde8601814769dbe6294d48819",
+      "size_bytes": 393764,
+      "sha256": "9b6cad63cea413cbbb2b520fc94cec3869a75a3a96d12c95cab56aee26a401a6",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_733041905",
@@ -109,610 +108,624 @@
     {
       "number": 7,
       "path": "data/t3/2026-12-05/batch-0007.json",
-      "size_bytes": 388804,
-      "sha256": "933e8ba2cfd63abbd276e3e50188563f61e1a3c2aa108d941609368f6167b081",
+      "size_bytes": 353612,
+      "sha256": "e8c859fec7079bb5c7d8e93e1eee2016e886b4fdc35631bd3c4231aea43e64cb",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_988970230",
         "mt_511385928",
+        "mt_023585003",
         "mt_735626714",
-        "mt_371012531",
-        "mt_644522814"
+        "mt_371012531"
       ]
     },
     {
       "number": 8,
       "path": "data/t3/2026-12-05/batch-0008.json",
-      "size_bytes": 375983,
-      "sha256": "3e599720249f08b37c532674cacd2205493f469339a50ff551dad7366134252b",
+      "size_bytes": 386495,
+      "sha256": "7e495845a511bd3ad0ce0e14423b5baa7fb1d7c088305fd38f69eec14e5dc7f4",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_644522814",
         "mt_206555653",
         "mt_511941924",
         "mt_899753208",
-        "mt_739291146",
-        "mt_466486792"
+        "mt_739291146"
       ]
     },
     {
       "number": 9,
       "path": "data/t3/2026-12-05/batch-0009.json",
-      "size_bytes": 378493,
-      "sha256": "6d44e2d171842deb23453087eb1ac7ca7999f56341ba76f8aaba567892f64f3d",
+      "size_bytes": 367932,
+      "sha256": "1084db587c84ae2f004301f8e334e535eeeb1a5700d6d34ab574fd2724387885",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_466486792",
         "mt_511997552",
         "mt_022598802",
         "mt_206593889",
-        "mt_511514327",
-        "mt_155799491"
+        "mt_511514327"
       ]
     },
     {
       "number": 10,
       "path": "data/t3/2026-12-05/batch-0010.json",
-      "size_bytes": 403977,
-      "sha256": "9f825fa7ec837d525da40cba2d1e7444bcdae15e5d1f9390981119ed3fb2caec",
+      "size_bytes": 403808,
+      "sha256": "7f68ccd6583861d9e8dedc514417dcf17e73ea116d5c090ded16ce87e0d1beed",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_155799491",
         "mt_022058101",
         "mt_200251006",
         "mt_155145897",
-        "mt_511974442",
-        "mt_377405452"
+        "mt_511974442"
       ]
     },
     {
       "number": 11,
       "path": "data/t3/2026-12-05/batch-0011.json",
-      "size_bytes": 343113,
-      "sha256": "8a82df2d957060ecdb772da427defe0292b0aad23c60d48af303179bef3e779d",
+      "size_bytes": 356324,
+      "sha256": "8215479ccbb6fdbe186c1d8df3732e9f05526c1a6689bc4a5230637188ff94ce",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_377405452",
         "mt_377454152",
         "mt_023045579",
-        "mt_023585003",
-        "mt_371504066",
-        "mt_468952509"
+        "mt_645298096",
+        "mt_371504066"
       ]
     },
     {
       "number": 12,
       "path": "data/t3/2026-12-05/batch-0012.json",
-      "size_bytes": 391131,
-      "sha256": "50d5951bc897099bd15c7fb13c2198a80356e53820f89e6a4629099d26ad0d70",
+      "size_bytes": 386138,
+      "sha256": "a572fdd0ad7647ee78df3a2dfd2b49f5cd996310183fdc7596114e3884640ca4",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_468952509",
         "mt_378582003",
         "mt_022577352",
         "mt_899722066",
-        "mt_733044164",
-        "mt_200713281"
+        "mt_733044164"
       ]
     },
     {
       "number": 13,
       "path": "data/t3/2026-12-05/batch-0013.json",
-      "size_bytes": 377740,
-      "sha256": "6233866a8535b7f94eff132144bb2db1d1429838291308b687662987e8760f5a",
+      "size_bytes": 377792,
+      "sha256": "86380bc6d28ef7930a166471d56d24d1225bacc61fdcd3a0010509882f489cdf",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_200713281",
         "mt_733555922",
         "mt_517326692",
         "mt_156547750",
-        "mt_988326729",
-        "mt_735012245"
+        "mt_988326729"
       ]
     },
     {
       "number": 14,
       "path": "data/t3/2026-12-05/batch-0014.json",
-      "size_bytes": 408506,
-      "sha256": "334d50fe3b05624632bc660413a8a564f7f3468fa957cdae9703fa59f651076b",
+      "size_bytes": 346028,
+      "sha256": "6ecaa6d2605420a5040cb37bcea09878a2414b558461875192fcef6236d28efc",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_461089282",
+        "mt_735012245",
         "mt_468195505",
-        "mt_643449946",
-        "mt_981882267",
-        "mt_150556011",
-        "mt_024223251"
+        "mt_378283662",
+        "mt_643449946"
       ]
     },
     {
       "number": 15,
       "path": "data/t3/2026-12-05/batch-0015.json",
-      "size_bytes": 380797,
-      "sha256": "59818a5c49a11f738f3dfd93d4b74dc07292021ca31455051bfcd9cc9cb94496",
+      "size_bytes": 394660,
+      "sha256": "5737232f6a9cb464640e31b6302eded26f7234e887c87eb00f21ffc992004c7f",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_981882267",
+        "mt_150556011",
+        "mt_024223251",
         "mt_643449492",
-        "mt_988391619",
-        "mt_377477800",
-        "mt_155791851",
-        "mt_024111412"
+        "mt_988391619"
       ]
     },
     {
       "number": 16,
       "path": "data/t3/2026-12-05/batch-0016.json",
-      "size_bytes": 276271,
-      "sha256": "8b2382227302633aa107ac60abb610cc6ec81efcb203f9016e68f4e7515f2529",
+      "size_bytes": 369985,
+      "sha256": "e734923a5457a1d559e6a222b48faa516e58828f704d75cea53665f8eb54f894",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_377477800",
+        "mt_155791851",
+        "mt_024111412",
         "mt_155794077",
-        "mt_157351500",
-        "mt_156899148",
-        "mt_649016886",
-        "mt_023585092"
+        "mt_157351500"
       ]
     },
     {
       "number": 17,
       "path": "data/t3/2026-12-05/batch-0017.json",
-      "size_bytes": 336100,
-      "sha256": "4ba742417c1aacc048ccae434e0a9bdc31bde43dcc62682f3d212520725c17d8",
+      "size_bytes": 319089,
+      "sha256": "7d2eb481e6500590a1a13007ff289125a3b7f465f71226185d9ce50ad2ef1817",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_207837586",
+        "mt_156899148",
+        "mt_023585092",
         "mt_150537118",
         "mt_895946869",
-        "mt_024198584",
-        "mt_150495830"
+        "mt_024198584"
       ]
     },
     {
       "number": 18,
       "path": "data/t3/2026-12-05/batch-0018.json",
-      "size_bytes": 391986,
-      "sha256": "2a19a089e501f9deeb38e6c30d35e4cd4c4c85666443af012cba60b61d327012",
+      "size_bytes": 387542,
+      "sha256": "bca6cf20d20879d283189fa01b7e0f84c199cfd670ca1baf4eb03ced1c21b777",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_150495830",
         "mt_206390852",
         "mt_022532549",
         "mt_155809473",
-        "mt_644019990",
-        "mt_466817602"
+        "mt_644019990"
       ]
     },
     {
       "number": 19,
       "path": "data/t3/2026-12-05/batch-0019.json",
-      "size_bytes": 383588,
-      "sha256": "8da49292415dfb0622268d8901323b460330e000534880b416504c2416528e91",
+      "size_bytes": 267816,
+      "sha256": "4902d1f0de78036906c805f95769625bd62bd899cd4de73d00d362ded35a1dfb",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_466817602",
+        "mt_896359929",
+        "mt_372687756",
         "mt_984081831",
-        "mt_024435095",
-        "mt_895342607",
-        "mt_511541264",
-        "mt_733735030"
+        "mt_024435095"
       ]
     },
     {
       "number": 20,
       "path": "data/t3/2026-12-05/batch-0020.json",
-      "size_bytes": 388282,
-      "sha256": "db7b710cb9920126af9cba60fb42a76e3047f1d7b856cab66e3466ca8e7e3a42",
+      "size_bytes": 401025,
+      "sha256": "c9034fbe701abd5ffc5822bb42352f89d164e86ead61b1e5072e83e715294332",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_895342607",
+        "mt_511541264",
+        "mt_733735030",
         "mt_022583333",
-        "mt_377266561",
-        "mt_377250833",
-        "mt_468684161",
-        "mt_514145312"
+        "mt_377266561"
       ]
     },
     {
       "number": 21,
       "path": "data/t3/2026-12-05/batch-0021.json",
-      "size_bytes": 344459,
-      "sha256": "e08c3cc13b9c3ba76a9aa6072da0436b5382c69aba5003980cbae3e33fa84c9d",
+      "size_bytes": 374682,
+      "sha256": "9aa2ed74162e41b4df3f4e4e28069febd87bdbc16d2a7ea6d18290cd3ace318b",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_377250833",
+        "mt_468684161",
+        "mt_514145312",
         "mt_899874370",
-        "mt_466496188",
-        "mt_984781876",
-        "mt_372554831",
-        "mt_156114380"
+        "mt_466496188"
       ]
     },
     {
       "number": 22,
       "path": "data/t3/2026-12-05/batch-0022.json",
-      "size_bytes": 386774,
-      "sha256": "4ee2fa00b28c5b3c570235a408350573c61d42bce9fc30dae42155e2522b7155",
+      "size_bytes": 267892,
+      "sha256": "70d9bef4e5c8287e1ad8d025178b6580cba85bcea4a4159d74fda2d54f75ff1e",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_156108835",
-        "mt_468472292",
-        "mt_514529964",
-        "mt_982913301",
-        "mt_156108849"
+        "mt_984781876",
+        "mt_984761684",
+        "mt_645213148",
+        "mt_461057504",
+        "mt_029184815"
       ]
     },
     {
       "number": 23,
       "path": "data/t3/2026-12-05/batch-0023.json",
-      "size_bytes": 372900,
-      "sha256": "3ef468069a192b2e92de108639cb98349ca5cfec280c9da9647c4fe7f8dc417f",
+      "size_bytes": 388338,
+      "sha256": "84e2b17cecb7e2cfd89c3f99d0c208f9da63bffafc342f0c5f7fb0d2ad2961ed",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_735796612",
-        "mt_371384233",
-        "mt_649630560",
-        "mt_023045903",
-        "mt_982913498"
+        "mt_372554831",
+        "mt_156114380",
+        "mt_156108835",
+        "mt_468472292",
+        "mt_514529964"
       ]
     },
     {
       "number": 24,
       "path": "data/t3/2026-12-05/batch-0024.json",
-      "size_bytes": 348579,
-      "sha256": "151ea3d0927297aed7492675355038b93f22ad15111b921f26409dc42f53d938",
+      "size_bytes": 371709,
+      "sha256": "19f0cc483449819e4e00bc0ccbbfbf192c86beb6f872db9e43c7aecaafc1966b",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_890857678",
-        "mt_514977323",
-        "mt_895204306",
-        "mt_643891293",
-        "mt_467985086"
+        "mt_982913301",
+        "mt_156108849",
+        "mt_735796612",
+        "mt_371384233",
+        "mt_649630560"
       ]
     },
     {
       "number": 25,
       "path": "data/t3/2026-12-05/batch-0025.json",
-      "size_bytes": 330074,
-      "sha256": "7c0a86c1894a97e7945aff7310770bb6da80a15e81d510cb941a1a7b8bac640c",
+      "size_bytes": 355046,
+      "sha256": "3f0e0591a8970b24393fc11e6d47f345d9b9d075f87ec0fc20d2bf59eab04a73",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_024738131",
-        "mt_981026720",
-        "mt_150463908",
-        "mt_895204350",
-        "mt_643891234"
+        "mt_023045903",
+        "mt_982913498",
+        "mt_890857678",
+        "mt_514977323",
+        "mt_890396575"
       ]
     },
     {
       "number": 26,
       "path": "data/t3/2026-12-05/batch-0026.json",
-      "size_bytes": 324441,
-      "sha256": "90986c4fdd45045d5914741454f43e1fcc9d345b1d8e706ef5d2021a445ff510",
+      "size_bytes": 313038,
+      "sha256": "7bed6117fbeab348d12472f3f8ef7371c5d8ee50f2490de9ed8d5f7d380886f2",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_024738148",
-        "mt_981026789",
-        "mt_150463957",
-        "mt_739152435",
-        "mt_467989751"
+        "mt_468061725",
+        "mt_895204306",
+        "mt_643891293",
+        "mt_467985086",
+        "mt_024738131"
       ]
     },
     {
       "number": 27,
       "path": "data/t3/2026-12-05/batch-0027.json",
-      "size_bytes": 327361,
-      "sha256": "87def5d9fd81833d8cab3c6b1037a54d58fe4b323820e2a445f30c276978c855",
+      "size_bytes": 330593,
+      "sha256": "6464d4644fd0774d114981966f2880d7d2bf6dd3358dfc987fb792b392a0daa1",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_024737483",
-        "mt_512646272",
-        "mt_206373695",
-        "mt_150464033",
-        "mt_739151921"
+        "mt_981026720",
+        "mt_150463908",
+        "mt_895204350",
+        "mt_643891234",
+        "mt_024738148"
       ]
     },
     {
       "number": 28,
       "path": "data/t3/2026-12-05/batch-0028.json",
-      "size_bytes": 320056,
-      "sha256": "6dcf24936ec8cb6925c7daf4265e7155a7140d1f89bc83a871589978c61cdda5",
+      "size_bytes": 324265,
+      "sha256": "cad77cd8808b3338b111391b7b1d3e923c3abd13acece09f31dc8b107162181d",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_895202528",
-        "mt_378515854",
-        "mt_643898385",
-        "mt_024737474",
-        "mt_512646261"
+        "mt_981026789",
+        "mt_150463957",
+        "mt_739152435",
+        "mt_467989751",
+        "mt_024737483"
       ]
     },
     {
       "number": 29,
       "path": "data/t3/2026-12-05/batch-0029.json",
-      "size_bytes": 242182,
-      "sha256": "8eab03cbceee96827bfdefc12880d3f3bd83a289877b20d5d926220a59c5af43",
+      "size_bytes": 327076,
+      "sha256": "1140ecc1b63faf4922171bf062072c1d15f9a2e20be4eb5983ad6c37ff984a88",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_739131297",
-        "mt_895292457",
-        "mt_378575082",
-        "mt_467969577",
-        "mt_024727842"
+        "mt_512646272",
+        "mt_206373695",
+        "mt_150464033",
+        "mt_739151921",
+        "mt_895202528"
       ]
     },
     {
       "number": 30,
       "path": "data/t3/2026-12-05/batch-0030.json",
-      "size_bytes": 287779,
-      "sha256": "e808cac95e7e3ab7261117dc5473056bdd1490d1ae43c49e5310ff9c8f7eaf4d",
+      "size_bytes": 310942,
+      "sha256": "c53217712bd8408343d4252ff4441568b99bd9e04685d4e5e3c0be2e3ddc8600",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_512616728",
-        "mt_981080616",
-        "mt_899773222",
-        "mt_466215547",
-        "mt_988346696"
+        "mt_378515854",
+        "mt_643898385",
+        "mt_024737474",
+        "mt_512646261",
+        "mt_739131297"
       ]
     },
     {
       "number": 31,
       "path": "data/t3/2026-12-05/batch-0031.json",
-      "size_bytes": 375030,
-      "sha256": "5f885e2838dabe57904996162c0d753361a79d40566baee4a63de2c32f01f6ed",
+      "size_bytes": 210596,
+      "sha256": "9f0c9e5638652d26d10070b3b10cbcb683d24e9bb00d92c5537ebf6433735ffa",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_200189923",
-        "mt_155873381",
-        "mt_899703003",
-        "mt_155869605",
-        "mt_155869659"
+        "mt_895292457",
+        "mt_378575082",
+        "mt_467969577",
+        "mt_024727842",
+        "mt_512616728"
       ]
     },
     {
       "number": 32,
       "path": "data/t3/2026-12-05/batch-0032.json",
-      "size_bytes": 408993,
-      "sha256": "3bdf9c545e0f3c77646b2956b0b165c644da4ae6cb1c10a58ba6f96382efcfc4",
+      "size_bytes": 326934,
+      "sha256": "651545111c2ae3edcf75104c04d6952cf56685c50d1901909af5fbb5d752a5a1",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_644092920",
-        "mt_899703048",
-        "mt_022531384",
-        "mt_733692626",
-        "mt_511927977"
+        "mt_981080616",
+        "mt_899773222",
+        "mt_466215547",
+        "mt_988346696",
+        "mt_200189923"
       ]
     },
     {
       "number": 33,
       "path": "data/t3/2026-12-05/batch-0033.json",
-      "size_bytes": 386860,
-      "sha256": "5d672e277526881e1a8c0b7c2806b3e75b005997db020702700c2fa6bc7df52d",
+      "size_bytes": 392945,
+      "sha256": "fb1f7f54e9848b48af6f7781bffb5a3eb7d4904eef89929cde308aa02e334d22",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_466259297",
-        "mt_511976968",
-        "mt_899742686",
-        "mt_466259146",
-        "mt_644086441"
+        "mt_155873381",
+        "mt_899703003",
+        "mt_155869605",
+        "mt_155869659",
+        "mt_644092920"
       ]
     },
     {
       "number": 34,
       "path": "data/t3/2026-12-05/batch-0034.json",
-      "size_bytes": 294197,
-      "sha256": "09cc92e13928119b65946b99b5482d9307245f1809a4631e8473ddb74209528b",
+      "size_bytes": 409179,
+      "sha256": "64f87633947742a36370e1026bdc94de00101465e777a8d96dae06d1b7df093e",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_377453705",
-        "mt_644086486",
-        "mt_466294692",
-        "mt_511965769",
-        "mt_988309604"
+        "mt_899703048",
+        "mt_022531384",
+        "mt_733692626",
+        "mt_511927977",
+        "mt_466259297"
       ]
     },
     {
       "number": 35,
       "path": "data/t3/2026-12-05/batch-0035.json",
-      "size_bytes": 291474,
-      "sha256": "159fc11d6147ddfaefde507f0c26ef9e9d1b933bed77f065d108d0cc449e08a4",
+      "size_bytes": 360315,
+      "sha256": "c60d0e5c89a736cef9cea4ef72dc7e6ddeb2c573168a303fc2b526e886480026",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_200132937",
-        "mt_155841340",
-        "mt_377453050",
-        "mt_155848803",
-        "mt_733616691"
+        "mt_511976968",
+        "mt_899742686",
+        "mt_466259146",
+        "mt_644086441",
+        "mt_377453705"
       ]
     },
     {
       "number": 36,
       "path": "data/t3/2026-12-05/batch-0036.json",
-      "size_bytes": 363223,
-      "sha256": "f214ed56bb38e078e76d8aa74a4d95ec4fdb020e0c350605f0728c954ffdd218",
+      "size_bytes": 294744,
+      "sha256": "aca7db2eb52ca203da01ca4af0bed28769d05a7a1833d5cee457d6ba29dd9dac",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_377454474",
-        "mt_511969911",
-        "mt_644080989",
-        "mt_022575372",
-        "mt_511969468"
+        "mt_644086486",
+        "mt_466294692",
+        "mt_511965769",
+        "mt_988309604",
+        "mt_200132937"
       ]
     },
     {
       "number": 37,
       "path": "data/t3/2026-12-05/batch-0037.json",
-      "size_bytes": 349433,
-      "sha256": "fa7bc835f09930e9d0e43e93f4ad100012458ee1e8b23f720eaa2146b23b3757",
+      "size_bytes": 291874,
+      "sha256": "77cfb1dedec715ec16fa2d7a6fcce874c9ca13c479f0a8d5c1138b5c1a13c821",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_988303206",
-        "mt_733093070",
-        "mt_732091172",
-        "mt_982932830",
-        "mt_207895391"
+        "mt_155841340",
+        "mt_377453050",
+        "mt_155848803",
+        "mt_733616691",
+        "mt_377454474"
       ]
     },
     {
       "number": 38,
       "path": "data/t3/2026-12-05/batch-0038.json",
-      "size_bytes": 410795,
-      "sha256": "0bb30e813d3d2933c5f891bda1046d8b2f91ecc54ad17228791a0ef9b3d799f3",
+      "size_bytes": 388458,
+      "sha256": "d0641c5c981c4759c158ca37f036bff025ae8bfdd5220c39807d2428cbe641da",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_644620491",
-        "mt_988973882",
-        "mt_155198555",
-        "mt_733746334",
-        "mt_377364775"
+        "mt_511969911",
+        "mt_644080989",
+        "mt_022575372",
+        "mt_511969468",
+        "mt_988303206"
       ]
     },
     {
       "number": 39,
       "path": "data/t3/2026-12-05/batch-0039.json",
-      "size_bytes": 351063,
-      "sha256": "35348dd4f4abb777d31485a04553801aef003344d0f2c18198f8da80e0c97851",
+      "size_bytes": 349455,
+      "sha256": "434c619b7d9fada324f512ec13fe3902adcb281f9f658d97d38caab3af139ea5",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_200126972",
-        "mt_733679250",
-        "mt_022504838",
-        "mt_200179571",
-        "mt_155836157"
+        "mt_733093070",
+        "mt_732091172",
+        "mt_982932830",
+        "mt_207895391",
+        "mt_644620491"
       ]
     },
     {
       "number": 40,
       "path": "data/t3/2026-12-05/batch-0040.json",
-      "size_bytes": 362056,
-      "sha256": "284341001727aa7413f02f0b0f30f27bbd67f28da3121371a12441785c388f4c",
+      "size_bytes": 398385,
+      "sha256": "d2010e92f31eca42d15dde90c3a39aaa0ec2904c2f8d254e655a4c0337fdd15f",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_644013533",
-        "mt_466257176",
-        "mt_377266545",
-        "mt_377260325",
-        "mt_466105482"
+        "mt_988973882",
+        "mt_155198555",
+        "mt_733746334",
+        "mt_377364775",
+        "mt_200126972"
       ]
     },
     {
       "number": 41,
       "path": "data/t3/2026-12-05/batch-0041.json",
-      "size_bytes": 280258,
-      "sha256": "cf6dfbf2e655ceddc99fb0201bd39408c199144185e1e09146653b4355314d2f",
+      "size_bytes": 345464,
+      "sha256": "07c5380c5865304b2d4923c4bd1e57beeff38e2052023f61c678863c0f72b868",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_468150900",
-        "mt_023244737",
-        "mt_023282219",
-        "mt_735310099",
-        "mt_649485531"
+        "mt_733679250",
+        "mt_022504838",
+        "mt_200179571",
+        "mt_155836157",
+        "mt_644013533"
       ]
     },
     {
       "number": 42,
       "path": "data/t3/2026-12-05/batch-0042.json",
-      "size_bytes": 284814,
-      "sha256": "2ec01724a2a520673ec7c8c0c481e94b08993b16de6d6cd9f1153fc79af70c65",
+      "size_bytes": 327911,
+      "sha256": "d899b29f1da7c1604214bc3300ab2ec39abdc92adb5d03138a2c6943f1f6f4ac",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_468691179",
-        "mt_023279920",
-        "mt_514163319",
-        "mt_982804484",
-        "mt_207038807"
+        "mt_466257176",
+        "mt_377266545",
+        "mt_377260325",
+        "mt_466105482",
+        "mt_468150900"
       ]
     },
     {
       "number": 43,
       "path": "data/t3/2026-12-05/batch-0043.json",
-      "size_bytes": 399582,
-      "sha256": "993e26abd508ebb87eb839628dfb06627c77bdb02f0dd30236233091076f4130",
+      "size_bytes": 402356,
+      "sha256": "a3596cc610208b6197d71c7835202a57c79f5bae940fd0955a446d69e39ae82e",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_023244737",
         "mt_512888288",
         "mt_981777176",
         "mt_895333546",
-        "mt_981014668",
-        "mt_150407333"
+        "mt_981014668"
       ]
     },
     {
       "number": 44,
       "path": "data/t3/2026-12-05/batch-0044.json",
-      "size_bytes": 292216,
-      "sha256": "c5f697cd30ba376b93959dffb4c8ad0fbf3b76291a08108cc76b3bd9f9fcb503",
+      "size_bytes": 288886,
+      "sha256": "dc1f2693fc8fb55f3b03d447124967764640c45196f5fdaddd98a534090b3981",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_150407333",
         "mt_895256428",
         "mt_024714993",
         "mt_981071448",
-        "mt_466266794",
-        "mt_200719333"
+        "mt_466266794"
       ]
     },
     {
       "number": 45,
       "path": "data/t3/2026-12-05/batch-0045.json",
-      "size_bytes": 304894,
-      "sha256": "87b77c4f5a18aee89d29738aa3d4a3e3f70bd0933ed60791aa607720b75a89f1",
+      "size_bytes": 326445,
+      "sha256": "4b592d22fac8b4466b9cb389f677e9540107435521860d0ec805df03a9caea56",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_200719333",
         "mt_022333473",
         "mt_024119078",
         "mt_981774399",
-        "mt_150997817",
-        "mt_895336785"
+        "mt_150997817"
       ]
     },
     {
       "number": 46,
       "path": "data/t3/2026-12-05/batch-0046.json",
-      "size_bytes": 300740,
-      "sha256": "43f2ea188a09a0b42b9aa115ccb1bad6bfb9c4de4409789754a4b7c169453d23",
+      "size_bytes": 278295,
+      "sha256": "bddf729a7202a9a532aae8b66a21c419dd6c6f867012d2d5f010d8ac74fc5a3c",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_895336785",
         "mt_643225062",
         "mt_206558118",
         "mt_739440669",
-        "mt_378662446",
-        "mt_022910542"
+        "mt_378662446"
       ]
     },
     {
       "number": 47,
       "path": "data/t3/2026-12-05/batch-0047.json",
-      "size_bytes": 408901,
-      "sha256": "c93f035cc813fcd1a37180989c220712646dc3047b90f7d11d70b3dcd69d19b4",
+      "size_bytes": 409381,
+      "sha256": "bfb2e54c5f57c00ac30a192c976c4fbf5dc0666b36cd1634cf11fd8a148cb8bb",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_022910542",
         "mt_024223313",
         "mt_643449469",
         "mt_981882896",
-        "mt_981882813",
-        "mt_206006787"
+        "mt_981882813"
       ]
     },
     {
       "number": 48,
       "path": "data/t3/2026-12-05/batch-0048.json",
-      "size_bytes": 380868,
-      "sha256": "66c79e3d31306290f8e787a98d433525ea35bf496ccd83897da05dfed1a0971c",
+      "size_bytes": 385461,
+      "sha256": "ef394c7e0d3c2c276bb51b2633c16e7acee6dd128b00c9fae29aba230f68feb8",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_206006787",
         "mt_378778120",
         "mt_024210097",
         "mt_150537176",
-        "mt_378702326",
-        "mt_733694101"
+        "mt_378702326"
       ]
     },
     {
       "number": 49,
       "path": "data/t3/2026-12-05/batch-0049.json",
-      "size_bytes": 235024,
-      "sha256": "eb38769f20c5d79efc099d2c8d94c158c2946ef1b8b4a7769c31f668fb45ebed",
+      "size_bytes": 260911,
+      "sha256": "bd0d4affeb03fa0df5540142acdfec0753d4954d50aaac48206391203493cde7",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_208506053",
+        "mt_155810368",
+        "mt_733694101",
+        "mt_150549361",
+        "mt_461061547",
+        "mt_208506053"
+      ]
+    },
+    {
+      "number": 50,
+      "path": "data/t3/2026-12-05/batch-0050.json",
+      "size_bytes": 230997,
+      "sha256": "e534e75bc6931404a27b373bb61c3885e756c3eb32029725c94b202fb18206f0",
+      "fixture_count": 5,
+      "fixture_ids": [
         "mt_513862746",
+        "mt_157940307",
         "mt_372041842",
         "mt_645109309",
         "mt_461528727"
       ]
     },
     {
-      "number": 50,
-      "path": "data/t3/2026-12-05/batch-0050.json",
+      "number": 51,
+      "path": "data/t3/2026-12-05/batch-0051.json",
       "size_bytes": 219443,
-      "sha256": "4c3c45b63c5b064fbeda882d1bc8115d8c0b39f4bc5b19c6d6c2316e54550bf5",
+      "sha256": "8af59a3119257f9cc10f64260a6c95c0f9333a5575edfd07dd536077ed47572d",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_029853452",
@@ -723,181 +736,195 @@
       ]
     },
     {
-      "number": 51,
-      "path": "data/t3/2026-12-05/batch-0051.json",
-      "size_bytes": 258622,
-      "sha256": "1ad52dbc2610c2180924b3fdd9bd0761249c4c3de9f22a8256de9d6c09934527",
+      "number": 52,
+      "path": "data/t3/2026-12-05/batch-0052.json",
+      "size_bytes": 284503,
+      "sha256": "a4745178b879d0b8b856b625cb90523e94a823bd54959ff7326a14629f784662",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_029853491",
         "mt_461967622",
         "mt_890808337",
-        "mt_890747824",
-        "mt_156739498"
-      ]
-    },
-    {
-      "number": 52,
-      "path": "data/t3/2026-12-05/batch-0052.json",
-      "size_bytes": 179930,
-      "sha256": "a1b4fcd026b7ce18556996a7e885e76fb8e3fc2c0faebf66a78b34949f888df4",
-      "fixture_count": 5,
-      "fixture_ids": [
-        "mt_023981718",
-        "mt_514378686",
-        "mt_982467069",
-        "mt_982402742",
-        "mt_150860817"
+        "mt_649016886",
+        "mt_890747824"
       ]
     },
     {
       "number": 53,
       "path": "data/t3/2026-12-05/batch-0053.json",
-      "size_bytes": 343910,
-      "sha256": "727d282348edb3b284e4c23b457c232cf3f8a54b58bad729693d6fba78de9d37",
+      "size_bytes": 155663,
+      "sha256": "fe65888f6e8f5b159cae6ab254c4ebca61d94bdc26bf48b1aa48ad817f52c257",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_512249533",
-        "mt_206671286",
-        "mt_739956704",
-        "mt_467782482",
-        "mt_150068169"
+        "mt_156739498",
+        "mt_023981718",
+        "mt_514378686",
+        "mt_982467069",
+        "mt_982402742"
       ]
     },
     {
       "number": 54,
       "path": "data/t3/2026-12-05/batch-0054.json",
-      "size_bytes": 172370,
-      "sha256": "9e6e51c4f5e47cac3716b2b21af3cfa810d428ddc7b5c0808961439866c7dc01",
+      "size_bytes": 235970,
+      "sha256": "3007cca3406184b2267e44a800ffeca677a4f4572f7caeb36c92ec18555ab8e7",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_512168738",
-        "mt_981807646",
-        "mt_512811585",
-        "mt_378568235",
-        "mt_981071431"
+        "mt_207837586",
+        "mt_739745915",
+        "mt_467408795",
+        "mt_512584839",
+        "mt_378361620"
       ]
     },
     {
       "number": 55,
       "path": "data/t3/2026-12-05/batch-0055.json",
-      "size_bytes": 367442,
-      "sha256": "4be5a0e73cc17be80750703a110055ffe12613462f33449a8a23e0599a2bd65e",
+      "size_bytes": 320816,
+      "sha256": "22dd17d91b78212b313a3a36b27f5b5688bcaf271deccb59aef30241650fe92a",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_512681979",
-        "mt_981068480",
-        "mt_022058158",
-        "mt_733716306",
-        "mt_022544294"
+        "mt_643536229",
+        "mt_467174007",
+        "mt_024940112",
+        "mt_512249533",
+        "mt_206671286"
       ]
     },
     {
       "number": 56,
       "path": "data/t3/2026-12-05/batch-0056.json",
-      "size_bytes": 329883,
-      "sha256": "b7a199fab7c15f85c72c8398a6af3a85c0dd15bd8a7a599ea77afe98d13e70f0",
+      "size_bytes": 256436,
+      "sha256": "c6a2a6ca66f235cdb30b2ad5998082855055d0460d00bddb37793e74e7c67914",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_899740062",
-        "mt_200839619",
-        "mt_982929787",
-        "mt_735357031",
-        "mt_023380872"
+        "mt_739956704",
+        "mt_467782482",
+        "mt_150068169",
+        "mt_512168738",
+        "mt_981807646"
       ]
     },
     {
       "number": 57,
       "path": "data/t3/2026-12-05/batch-0057.json",
-      "size_bytes": 250347,
-      "sha256": "5c46826f4c8e465a25d332f04325e3ef7d6c97a6916faa77ce532d1453c3abe7",
+      "size_bytes": 264764,
+      "sha256": "2e87948275b78617252cc1df5d9adef702ea4b6f4a1d90da81282abe845fd81c",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_982269606",
-        "mt_730439326",
-        "mt_895339288",
-        "mt_206303963",
-        "mt_150454351"
+        "mt_512811585",
+        "mt_378568235",
+        "mt_981071431",
+        "mt_512681979",
+        "mt_981068480"
       ]
     },
     {
       "number": 58,
       "path": "data/t3/2026-12-05/batch-0058.json",
-      "size_bytes": 410594,
-      "sha256": "6eee05389fce9333a3bb6ca3b0d24d6af21e7101795cf33d9e6b8cb58d36e86b",
+      "size_bytes": 372587,
+      "sha256": "0c163e6917255e35659d5cbfbedb57733e295b64333a815ec4417e2d3fa55c53",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_022531345",
-        "mt_988327278",
-        "mt_022531372",
-        "mt_733654976",
-        "mt_200193133"
+        "mt_022058158",
+        "mt_733716306",
+        "mt_022544294",
+        "mt_899740062",
+        "mt_200839619"
       ]
     },
     {
       "number": 59,
       "path": "data/t3/2026-12-05/batch-0059.json",
-      "size_bytes": 305107,
-      "sha256": "05f8646d582c2e7169e310db4a935e6293cb04863a8cb62c1bb203de2a651368",
+      "size_bytes": 282456,
+      "sha256": "ef9ed8260bd461130d9969966f39b247c87b233ebfb19cc020cc2104ed527f59",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_377275060",
-        "mt_735765300",
-        "mt_511947836",
-        "mt_157950531",
-        "mt_735024136"
+        "mt_982929787",
+        "mt_735357031",
+        "mt_023380872",
+        "mt_982269606",
+        "mt_730439326"
       ]
     },
     {
       "number": 60,
       "path": "data/t3/2026-12-05/batch-0060.json",
-      "size_bytes": 133932,
-      "sha256": "867bc5c787a73bf1842f5a37e96f1b49b6faa0ffbdf0ea806eb7b69f6c196125",
+      "size_bytes": 293047,
+      "sha256": "c1360a7e3f1e6a7a5a428c227c09e22c7d86e812cbd0462bf35770973f949154",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_468150966",
-        "mt_735024140",
-        "mt_371206568",
-        "mt_156739437",
-        "mt_735024125"
+        "mt_739659675",
+        "mt_895339288",
+        "mt_206303963",
+        "mt_150454351",
+        "mt_022531345"
       ]
     },
     {
       "number": 61,
       "path": "data/t3/2026-12-05/batch-0061.json",
-      "size_bytes": 163472,
-      "sha256": "eac01161a8133f6d734883d6e2917bdeb30f77d35ccda34364b23ffa9bf3f50d",
+      "size_bytes": 409268,
+      "sha256": "6f5d71ee0a95b6e781b3fb208b664c558ef10f33df76688d9169f67ab39291d2",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_371206507",
-        "mt_649512812",
-        "mt_468150955",
-        "mt_023981787",
-        "mt_739659675"
+        "mt_988327278",
+        "mt_022531372",
+        "mt_733654976",
+        "mt_200193133",
+        "mt_377275060"
       ]
     },
     {
       "number": 62,
       "path": "data/t3/2026-12-05/batch-0062.json",
-      "size_bytes": 279202,
-      "sha256": "74e48d704b65f696e4fb1ab4700486126d0dbd82d93f128caabecc8836e252a4",
+      "size_bytes": 248316,
+      "sha256": "9b821ae609a7e3d5fd89fb25912656e26f6a9f35fb8494a90891f61737bd8d52",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_895705785",
-        "mt_643093062",
-        "mt_150647953",
-        "mt_643985225",
-        "mt_643326395"
+        "mt_735765300",
+        "mt_511947836",
+        "mt_157950531",
+        "mt_735024136",
+        "mt_468150966"
       ]
     },
     {
       "number": 63,
       "path": "data/t3/2026-12-05/batch-0063.json",
-      "size_bytes": 349290,
-      "sha256": "a8b96b88174a5e08e97ea9cf8d656ee6b3435d8a834856174615e5c982e7a770",
+      "size_bytes": 133739,
+      "sha256": "fd093706adfb2a2e864b7f06b2c3943c3af91d30f77c257f9e9c278fcf65d70b",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_150549361",
+        "mt_735024140",
+        "mt_371206568",
+        "mt_156739437",
+        "mt_735024125",
+        "mt_371206507"
+      ]
+    },
+    {
+      "number": 64,
+      "path": "data/t3/2026-12-05/batch-0064.json",
+      "size_bytes": 210080,
+      "sha256": "fa8bf7fe9e38bcd9fb8760ecea3fc1d2bc4628f990bb6ba8fad3cb6f42ebceca",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_649512812",
+        "mt_468150955",
+        "mt_023981787",
+        "mt_150647953",
+        "mt_643985225"
+      ]
+    },
+    {
+      "number": 65,
+      "path": "data/t3/2026-12-05/batch-0065.json",
+      "size_bytes": 372644,
+      "sha256": "c9573d6ceb705f847bb6740eca4572d7eac784d48624393197f76d345e1e8e17",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_643326395",
         "mt_378027614",
         "mt_022017983",
         "mt_511586361",
@@ -905,10 +932,10 @@
       ]
     },
     {
-      "number": 64,
-      "path": "data/t3/2026-12-05/batch-0064.json",
+      "number": 66,
+      "path": "data/t3/2026-12-05/batch-0066.json",
       "size_bytes": 371547,
-      "sha256": "ac226be7fe898953853a74fa898a2ebe3438d5f964db623cdf9d44654d1d9261",
+      "sha256": "57af3dce6ced73390d5d0338226a4be650f6d3c99bea18f37b23ff8355ea80dc",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_644548128",
@@ -919,10 +946,10 @@
       ]
     },
     {
-      "number": 65,
-      "path": "data/t3/2026-12-05/batch-0065.json",
+      "number": 67,
+      "path": "data/t3/2026-12-05/batch-0067.json",
       "size_bytes": 318857,
-      "sha256": "bbb3de151735bdc6a0fe47294fb7753205315c41634524896e5ae6d778528228",
+      "sha256": "ab55c3bf3c9f9d42deeec9db8c332e5562be810216a2fe7fba1eee55e7465ad4",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_022009128",
@@ -933,27 +960,27 @@
       ]
     },
     {
-      "number": 66,
-      "path": "data/t3/2026-12-05/batch-0066.json",
-      "size_bytes": 256304,
-      "sha256": "5b8364ee71fe8aa55c6360c4c58ef12856d7a6a35c9f84c25d59299772d0b328",
+      "number": 68,
+      "path": "data/t3/2026-12-05/batch-0068.json",
+      "size_bytes": 258821,
+      "sha256": "c75fd86bc90426a1fa970a73692658dbc6de618904de02a8c368c038fe3d1201",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_466248626",
+        "mt_512942566",
         "mt_512671317",
         "mt_649512843",
-        "mt_514378665",
-        "mt_895707383"
+        "mt_514378665"
       ]
     },
     {
-      "number": 67,
-      "path": "data/t3/2026-12-05/batch-0067.json",
-      "size_bytes": 293929,
-      "sha256": "467cfce39486363eb776b327b1c436401130bf29f1a2ae0042db5e1c4838f0c0",
+      "number": 69,
+      "path": "data/t3/2026-12-05/batch-0069.json",
+      "size_bytes": 295060,
+      "sha256": "6d99cf7a6d702715d356a3c9edeb5226e9b73607304eb9e07a79297c0368c3fd",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_512942566",
+        "mt_895707383",
         "mt_024410434",
         "mt_378710714",
         "mt_155863967",
@@ -961,10 +988,10 @@
       ]
     },
     {
-      "number": 68,
-      "path": "data/t3/2026-12-05/batch-0068.json",
-      "size_bytes": 302345,
-      "sha256": "7e3ccd571f767ce1fe37affe6c0fbaa23b623a7851285c603d9f552991fbb045",
+      "number": 70,
+      "path": "data/t3/2026-12-05/batch-0070.json",
+      "size_bytes": 302802,
+      "sha256": "619cd7f25214477a4182e2325474178a48de9297a247d4aa32d37068b7f6e83b",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_467066465",
@@ -975,10 +1002,10 @@
       ]
     },
     {
-      "number": 69,
-      "path": "data/t3/2026-12-05/batch-0069.json",
-      "size_bytes": 332386,
-      "sha256": "c8cc6c82c5ce5e9bce3fe0b99de0ad56601d5c988c817e7eaa7880235f0a2382",
+      "number": 71,
+      "path": "data/t3/2026-12-05/batch-0071.json",
+      "size_bytes": 332823,
+      "sha256": "fcd49352395b9153be2e64e0dd786e2930dd2560b2a92ed1b9c27ac12d3502d4",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_024112704",
@@ -989,10 +1016,10 @@
       ]
     },
     {
-      "number": 70,
-      "path": "data/t3/2026-12-05/batch-0070.json",
-      "size_bytes": 390460,
-      "sha256": "aa1c2cb74a6299dff0305a6e0e5d8c8a020ab07f840cce8487e11ce69584a386",
+      "number": 72,
+      "path": "data/t3/2026-12-05/batch-0072.json",
+      "size_bytes": 390516,
+      "sha256": "aca6f6a042fa47d5c58155e40f20129591e293ba102805afee1db593d3d862b1",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_984711677",
@@ -1003,10 +1030,10 @@
       ]
     },
     {
-      "number": 71,
-      "path": "data/t3/2026-12-05/batch-0071.json",
-      "size_bytes": 342068,
-      "sha256": "2973d063b825f76bf0348eec30cbfb2b048f4d6bdc02944e26fa311567ee5a24",
+      "number": 73,
+      "path": "data/t3/2026-12-05/batch-0073.json",
+      "size_bytes": 342128,
+      "sha256": "c57afab0f2d9b983b6fd30d77d25843829685bf3c57ee535679b2b46b9ea74f1",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_735074699",
@@ -1017,10 +1044,10 @@
       ]
     },
     {
-      "number": 72,
-      "path": "data/t3/2026-12-05/batch-0072.json",
-      "size_bytes": 341616,
-      "sha256": "220f7c13a98b4ec49f9afc8ef0a89475fe896c7dd1b0bb5b7c67802b7aa615f4",
+      "number": 74,
+      "path": "data/t3/2026-12-05/batch-0074.json",
+      "size_bytes": 341674,
+      "sha256": "fff87a31eac2e1e9aec5489fd2d0d5e65f6c232798655a4f83a062265e22b79d",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_466122885",
@@ -1031,10 +1058,10 @@
       ]
     },
     {
-      "number": 73,
-      "path": "data/t3/2026-12-05/batch-0073.json",
-      "size_bytes": 392619,
-      "sha256": "d7fb0cff520813f6f26ae6b177fa52b69f84ca159e918744c4f2f9cb130681fd",
+      "number": 75,
+      "path": "data/t3/2026-12-05/batch-0075.json",
+      "size_bytes": 392679,
+      "sha256": "b965f3bb8c0b5f35ce4af507c682512ba1bc5b070b75c15c3e5853cf215d6145",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_511399419",
