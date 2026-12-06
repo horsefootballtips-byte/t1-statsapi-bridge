@@ -1,0 +1,48 @@
+{
+  "schema": "T5_DAILY_REFRESH_DIFF_V1",
+  "operating_date": "2026-12-07",
+  "refreshed_at_utc": "2026-12-06T09:35:20.483Z",
+  "previous_generated_at_utc": "2026-12-05T10:04:03.692Z",
+  "current_generated_at_utc": "2026-12-06T09:35:20.332Z",
+  "previous_source_sha256": "6198f4784316f7677aecaaf03b24a661c7d29d4ad85bfdf7eeaf5a64f2ef1149",
+  "current_source_sha256": "616bc9edf37dce5519bb9883b9372d8dc4f82a1125674243b83a258020310721",
+  "previous_fixture_count": 61,
+  "current_fixture_count": 62,
+  "added_fixture_ids": [
+    "mt_023331224"
+  ],
+  "removed_fixture_ids": [],
+  "changed_fixture_ids": [
+    "mt_895469308",
+    "mt_643056481"
+  ],
+  "changed_enrichment_ids": [
+    "mt_895469308",
+    "mt_643056481"
+  ],
+  "missing_odds_ids": [
+    "mt_984630008",
+    "mt_645156665",
+    "mt_461514448",
+    "mt_643898310",
+    "mt_739053664",
+    "mt_378217445",
+    "mt_024932599",
+    "mt_150973893",
+    "mt_467015258",
+    "mt_155836663",
+    "mt_988362217",
+    "mt_895364748",
+    "mt_467186212",
+    "mt_512341934",
+    "mt_643488446",
+    "mt_643594056",
+    "mt_157970454",
+    "mt_024277229",
+    "mt_512285241",
+    "mt_895469308",
+    "mt_643056481",
+    "mt_023331224"
+  ],
+  "unresolved_diagnostics_count": 7
+}
