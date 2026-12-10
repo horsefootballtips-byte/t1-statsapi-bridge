@@ -1,0 +1,219 @@
+{
+  "schema": "T5_T3_SHARDED_MANIFEST_V1",
+  "operating_date": "2026-12-16",
+  "state": "COMPLETE",
+  "T3_READY": true,
+  "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
+  "source_snapshot": {
+    "path": "data/2026-12-16.json",
+    "size_bytes": 4623213,
+    "sha256": "fdac9163fcc39419deacc6e6c136dba654cd55afd20d19e6a8281ca9707b1c83"
+  },
+  "source_fixtures": 67,
+  "source_enriched": 67,
+  "published_fixtures": 67,
+  "fixture_count": 67,
+  "batch_count": 14,
+  "max_batch_bytes": 420000,
+  "player_evidence": {
+    "state": "NOT_AVAILABLE",
+    "path": null,
+    "match_ids": []
+  },
+  "evidence_policy": "Source facts preserved in compact bounded form; original full snapshot available for forensic readback. Never infer missing facts.",
+  "batch_files": [
+    {
+      "number": 1,
+      "path": "data/t3/2026-12-16/batch-0001.json",
+      "size_bytes": 314801,
+      "sha256": "9f5bcd0b792fbc9398b52e1751a3833362a4bd166707a91bf32839a554594f9b",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_029810330",
+        "mt_208960662",
+        "mt_157305008",
+        "mt_730293935",
+        "mt_896459595"
+      ]
+    },
+    {
+      "number": 2,
+      "path": "data/t3/2026-12-16/batch-0002.json",
+      "size_bytes": 376687,
+      "sha256": "f58000504ae040c4d0f0829b8728b7a63e26a31cec387416b8a2a7df8cc2f646",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_890782055",
+        "mt_371466865",
+        "mt_514731949",
+        "mt_735147235",
+        "mt_890248257"
+      ]
+    },
+    {
+      "number": 3,
+      "path": "data/t3/2026-12-16/batch-0003.json",
+      "size_bytes": 376325,
+      "sha256": "9cf97f3aa89f28b5fb1dc12af0e93aa449d3c9e7f7bdbf47087efce8af7b07b8",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_371503582",
+        "mt_649816839",
+        "mt_468954977",
+        "mt_023780742",
+        "mt_982069016"
+      ]
+    },
+    {
+      "number": 4,
+      "path": "data/t3/2026-12-16/batch-0004.json",
+      "size_bytes": 345785,
+      "sha256": "731e2cf1bb4fd84874d5757501bde70d637fdab1b1d85ba617342c5c32ed9786",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_207392363",
+        "mt_156431451",
+        "mt_890733534",
+        "mt_461505251",
+        "mt_207123708"
+      ]
+    },
+    {
+      "number": 5,
+      "path": "data/t3/2026-12-16/batch-0005.json",
+      "size_bytes": 320629,
+      "sha256": "ebae647c94f9e020a33f5e4776532013b7a44e26c832eccc955473b21a54a75d",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_372087888",
+        "mt_645134334",
+        "mt_461576709",
+        "mt_157391676",
+        "mt_981117241"
+      ]
+    },
+    {
+      "number": 6,
+      "path": "data/t3/2026-12-16/batch-0006.json",
+      "size_bytes": 338207,
+      "sha256": "f5d5b23c8732eb6ebca7a617e63bc00b957815cfe1cc42d58be1399e9423f36b",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_739994502",
+        "mt_649068932",
+        "mt_514594284",
+        "mt_156139635",
+        "mt_150830167"
+      ]
+    },
+    {
+      "number": 7,
+      "path": "data/t3/2026-12-16/batch-0007.json",
+      "size_bytes": 344949,
+      "sha256": "1592e242ed4074ed6ca4936adca0bbab13d3bd70e1b4cb153b8ea6cef310c762",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_896438478",
+        "mt_981864939",
+        "mt_896380599",
+        "mt_467287456",
+        "mt_024441399"
+      ]
+    },
+    {
+      "number": 8,
+      "path": "data/t3/2026-12-16/batch-0008.json",
+      "size_bytes": 313229,
+      "sha256": "b8a332fb8fe5f8c148634367c9da2d8ceae22d9ba67cafaf2c546d299342b415",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_156186055",
+        "mt_208599031",
+        "mt_649606010",
+        "mt_513852826",
+        "mt_513785449"
+      ]
+    },
+    {
+      "number": 9,
+      "path": "data/t3/2026-12-16/batch-0009.json",
+      "size_bytes": 330489,
+      "sha256": "fe4f3a3937dc6d8e44030a0386a27090899155d1b6688ccb6dd515d3face2b50",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_649433854",
+        "mt_467651440",
+        "mt_372614282",
+        "mt_029155954",
+        "mt_895922903"
+      ]
+    },
+    {
+      "number": 10,
+      "path": "data/t3/2026-12-16/batch-0010.json",
+      "size_bytes": 359836,
+      "sha256": "784a3d99694a16db1ab1f4c7c09fb748d44bc0c7a4f276f210e8ff69c1f62016",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_372631876",
+        "mt_739311353",
+        "mt_378755710",
+        "mt_513899391",
+        "mt_150860131"
+      ]
+    },
+    {
+      "number": 11,
+      "path": "data/t3/2026-12-16/batch-0011.json",
+      "size_bytes": 305594,
+      "sha256": "09cb15cecfd9c1375bc89aa8962683f51788ed067e965c80a474077ad5a71355",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_378418301",
+        "mt_643093613",
+        "mt_156500467",
+        "mt_467282006",
+        "mt_512949887"
+      ]
+    },
+    {
+      "number": 12,
+      "path": "data/t3/2026-12-16/batch-0012.json",
+      "size_bytes": 268867,
+      "sha256": "b1935010ea478c5ebbc08d7ceff32f890c704eb8f80a5bcaa0b8e5e688531b07",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_150860169",
+        "mt_895705802",
+        "mt_378418383",
+        "mt_643093630",
+        "mt_467287471"
+      ]
+    },
+    {
+      "number": 13,
+      "path": "data/t3/2026-12-16/batch-0013.json",
+      "size_bytes": 282998,
+      "sha256": "d1c8b75bebe30e699a1ee6f7576fbc58f43421748edaa69f46c1cac8921cc4f1",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_024534043",
+        "mt_512942522",
+        "mt_150860103",
+        "mt_895705898",
+        "mt_466111225"
+      ]
+    },
+    {
+      "number": 14,
+      "path": "data/t3/2026-12-16/batch-0014.json",
+      "size_bytes": 127478,
+      "sha256": "b574c9b66c2b5e7d7a82e84e1a0c8c10b6894821c0ba2d16e3d5bc31fee55e88",
+      "fixture_count": 2,
+      "fixture_ids": [
+        "mt_644555051",
+        "mt_206738505"
+      ]
+    }
+  ]
+}
