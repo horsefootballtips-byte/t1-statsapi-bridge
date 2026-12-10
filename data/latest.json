@@ -1,38 +1,38 @@
 {
   "schema": "T5_STATSAPI_GITHUB_INDEX_V5",
-  "generated_at_utc": "2026-12-10T16:56:05.906Z",
-  "base_operating_date": "2026-12-12",
+  "generated_at_utc": "2026-12-10T17:23:05.308Z",
+  "base_operating_date": "2026-12-13",
   "state": "CONTINUATION_REQUIRED",
   "outputs": [
     {
-      "operating_date": "2026-12-12",
-      "filename": "data/2026-12-12.json",
-      "fixture_count": 363,
-      "enriched_count": 363,
+      "operating_date": "2026-12-13",
+      "filename": "data/2026-12-13.json",
+      "fixture_count": 241,
+      "enriched_count": 241,
       "state": "COMPLETE",
       "validation": {
         "schema_ok": true,
         "operating_date_ok": true,
         "snapshot_state_ok": true,
-        "expected_fixture_count": 363,
-        "actual_fixture_count": 363,
-        "expected_enriched_count": 363,
-        "actual_enriched_count": 363,
+        "expected_fixture_count": 241,
+        "actual_fixture_count": 241,
+        "expected_enriched_count": 241,
+        "actual_enriched_count": 241,
         "incomplete_enriched_count": 0,
-        "unique_fixture_count": 363,
-        "unique_enriched_count": 363,
+        "unique_fixture_count": 241,
+        "unique_enriched_count": 241,
         "missing_team_count": 0,
         "orphan_enriched_count": 0,
-        "byte_size": 33755613,
-        "sha256": "40196419f14534051cfa3c01eae949d19f63d8cd6766750a0e78d8519aea8665",
+        "byte_size": 20383310,
+        "sha256": "fd1a04735766bcd506f136ff9c58b4ffd21f96343d04a1fc94688bef343d83b7",
         "state": "VALIDATED"
       }
     },
     {
-      "operating_date": "2026-12-13",
-      "filename": "data/2026-12-13.checkpoint.json",
-      "fixture_count": 241,
-      "enriched_count": 60,
+      "operating_date": "2026-12-14",
+      "filename": "data/2026-12-14.checkpoint.json",
+      "fixture_count": 60,
+      "enriched_count": 36,
       "state": "CONTINUATION_REQUIRED"
     }
   ]
