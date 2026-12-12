@@ -16,9 +16,15 @@
   "batch_count": 13,
   "max_batch_bytes": 420000,
   "player_evidence": {
-    "state": "NOT_AVAILABLE",
-    "path": null,
-    "match_ids": []
+    "state": "VERIFIED_PREKICKOFF",
+    "path": "data/2026-12-14.players.json",
+    "match_ids": [
+      "mt_981274313"
+    ],
+    "size_bytes": 1163570,
+    "sha256": "06f72fe20633d17875fa6960b3a8e040f1713d59226742dfabc9afe6473503d6",
+    "captured_at_utc": "2026-12-12T18:03:02.862Z",
+    "source_snapshot_sha256": "ca53a7c915965a3be2009b6b990a9092534ea4c02ac554e12d23ac449178e366"
   },
   "evidence_policy": "Source facts preserved in compact bounded form; original full snapshot available for forensic readback. Never infer missing facts.",
   "batch_files": [
