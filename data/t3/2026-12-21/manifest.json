@@ -6,8 +6,8 @@
   "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
   "source_snapshot": {
     "path": "data/2026-12-21.json",
-    "size_bytes": 3170442,
-    "sha256": "5b7860e50b3c0af04b6a22218678ca3dc721cf3995fcfa27b9cdcbc5960e5028"
+    "size_bytes": 3195269,
+    "sha256": "e658cf60d1533435d89fe20b71bdaec57b2521018bd4e889b66ca781f7a34767"
   },
   "source_fixtures": 43,
   "source_enriched": 43,
@@ -53,29 +53,29 @@
     {
       "number": 3,
       "path": "data/t3/2026-12-21/batch-0003.json",
-      "size_bytes": 352162,
-      "sha256": "ce7fca76a73103ddad6c5fb10ab99e5573b2cd2319395fc9e7901580d2a33496",
+      "size_bytes": 348097,
+      "sha256": "a56063ce81e71204e18f173d0b20ec0f33e2c61f590735cc232ef5838e641a03",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_024319598",
         "mt_988928174",
         "mt_377401130",
         "mt_644002828",
-        "mt_371186223"
+        "mt_984164261"
       ]
     },
     {
       "number": 4,
       "path": "data/t3/2026-12-21/batch-0004.json",
-      "size_bytes": 339818,
-      "sha256": "600a610a6e856d036e13cda887def74e6b44a44fe270682a37f81a97506ae4b8",
+      "size_bytes": 349740,
+      "sha256": "268c426fe1c23c85cc4443ea26aecf8ff0a40a5ea1f5e3add547d9fa14bb89a0",
       "fixture_count": 5,
       "fixture_ids": [
+        "mt_371186223",
         "mt_150973859",
         "mt_739402632",
         "mt_378567488",
-        "mt_895249097",
-        "mt_984164261"
+        "mt_895249097"
       ]
     },
     {
@@ -109,8 +109,8 @@
     {
       "number": 7,
       "path": "data/t3/2026-12-21/batch-0007.json",
-      "size_bytes": 282479,
-      "sha256": "16f3e55278deccc6076f1adbb65bb7fbc56aea89fef47e0989b01c589a9c811e",
+      "size_bytes": 282478,
+      "sha256": "fc674df738e94c6a908f740ea0a799578216778c9655851a199138d4aee75a9f",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_730319495",
@@ -123,8 +123,8 @@
     {
       "number": 8,
       "path": "data/t3/2026-12-21/batch-0008.json",
-      "size_bytes": 300134,
-      "sha256": "addce0c4daab4fa5f07ab405236bb5195d66ebb8a9ff76c8c9b629b550f7011d",
+      "size_bytes": 300131,
+      "sha256": "b1fdf3b1fe2f2ffac5a6a2397f83be26b6f98d735fb6fa585cd5fbd48e16c80d",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_981349803",
