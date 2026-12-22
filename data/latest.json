@@ -1,40 +1,15 @@
 {
   "schema": "T5_STATSAPI_GITHUB_INDEX_V5",
-  "generated_at_utc": "2026-12-21T13:08:49.084Z",
-  "base_operating_date": "2026-12-21",
+  "generated_at_utc": "2026-12-22T08:13:09.942Z",
+  "base_operating_date": "2026-12-22",
   "state": "COMPLETE",
   "outputs": [
-    {
-      "operating_date": "2026-12-21",
-      "filename": "data/2026-12-21.json",
-      "fixture_count": 43,
-      "enriched_count": 43,
-      "state": "COMPLETE",
-      "validation": {
-        "schema_ok": true,
-        "operating_date_ok": true,
-        "snapshot_state_ok": true,
-        "expected_fixture_count": 43,
-        "actual_fixture_count": 43,
-        "expected_enriched_count": 43,
-        "actual_enriched_count": 43,
-        "incomplete_enriched_count": 0,
-        "unique_fixture_count": 43,
-        "unique_enriched_count": 43,
-        "missing_team_count": 0,
-        "orphan_enriched_count": 0,
-        "byte_size": 3248064,
-        "sha256": "e952658b430c04aea87fd12f7b0121b6a8ff77189097909e1fcec8f9eb558c8d",
-        "state": "VALIDATED"
-      }
-    },
     {
       "operating_date": "2026-12-22",
       "filename": "data/2026-12-22.json",
       "fixture_count": 41,
       "enriched_count": 41,
       "state": "COMPLETE",
-      "source_reuse": "UNCHANGED_MATERIAL_FIXTURE_IDENTITIES",
       "validation": {
         "schema_ok": true,
         "operating_date_ok": true,
@@ -48,8 +23,8 @@
         "unique_enriched_count": 41,
         "missing_team_count": 0,
         "orphan_enriched_count": 0,
-        "byte_size": 2798288,
-        "sha256": "1092a8fd916dc8b5964778f6ff8902169889d98fa895f4f297a060452f33c4b0",
+        "byte_size": 2792652,
+        "sha256": "faaa50f9be220e6c83b68163b74ee48202258efa2578dc408fccd62ef7d78f14",
         "state": "VALIDATED"
       }
     },
@@ -72,8 +47,32 @@
         "unique_enriched_count": 60,
         "missing_team_count": 0,
         "orphan_enriched_count": 0,
-        "byte_size": 4130237,
-        "sha256": "dfb0aa31c0c88839e2d74da92a232f47afed02ed9ec5b2577b59a414bff84205",
+        "byte_size": 4158498,
+        "sha256": "71f5df474f12276369371cfce2cf907318cf0dd2439d2371901fc9fffb93d9b5",
+        "state": "VALIDATED"
+      }
+    },
+    {
+      "operating_date": "2026-12-24",
+      "filename": "data/2026-12-24.json",
+      "fixture_count": 37,
+      "enriched_count": 37,
+      "state": "COMPLETE",
+      "validation": {
+        "schema_ok": true,
+        "operating_date_ok": true,
+        "snapshot_state_ok": true,
+        "expected_fixture_count": 37,
+        "actual_fixture_count": 37,
+        "expected_enriched_count": 37,
+        "actual_enriched_count": 37,
+        "incomplete_enriched_count": 0,
+        "unique_fixture_count": 37,
+        "unique_enriched_count": 37,
+        "missing_team_count": 0,
+        "orphan_enriched_count": 0,
+        "byte_size": 2423900,
+        "sha256": "1e3cf6e0a5411e9562d4e2179a446ab08326740ce14be8fbc8f30356dfe8c04d",
         "state": "VALIDATED"
       }
     }
