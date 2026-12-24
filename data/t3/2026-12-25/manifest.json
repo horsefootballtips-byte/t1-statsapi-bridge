@@ -6,13 +6,13 @@
   "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
   "source_snapshot": {
     "path": "data/2026-12-25.json",
-    "size_bytes": 2039307,
-    "sha256": "d217c6411f6d36bd4dce95c5a875d274298243ce57e58b5f26cb754e2464f8b3"
+    "size_bytes": 2011262,
+    "sha256": "30d42ece6f53106b8c10c849e73087bfa61a9c3c5d82b301147c0faac1920a2d"
   },
-  "source_fixtures": 35,
-  "source_enriched": 35,
-  "published_fixtures": 35,
-  "fixture_count": 35,
+  "source_fixtures": 34,
+  "source_enriched": 34,
+  "published_fixtures": 34,
+  "fixture_count": 34,
   "batch_count": 7,
   "max_batch_bytes": 420000,
   "player_evidence": {
@@ -25,12 +25,12 @@
     {
       "number": 1,
       "path": "data/t3/2026-12-25/batch-0001.json",
-      "size_bytes": 334852,
-      "sha256": "629175f8bba4bc01167c6e3fd563269dfeef85b1618ebf77ead148fac5d9cff8",
+      "size_bytes": 337337,
+      "sha256": "b5fa62d95bf4eb1a6fe543dc4a63aa0305012025c7fb3cf51ce9b6983eaada5f",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_645389903",
         "mt_730312375",
+        "mt_645389903",
         "mt_207072805",
         "mt_514624121",
         "mt_461772942"
@@ -53,8 +53,8 @@
     {
       "number": 3,
       "path": "data/t3/2026-12-25/batch-0003.json",
-      "size_bytes": 222187,
-      "sha256": "b14afcd1b90cd2f6ce50176e9457e708455181105e144fd87f30865064c27594",
+      "size_bytes": 222186,
+      "sha256": "752cc520c2e85a62f1530cc394c6f34093da450a09f6e68f618130b69bf08fdc",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_461772921",
@@ -67,8 +67,8 @@
     {
       "number": 4,
       "path": "data/t3/2026-12-25/batch-0004.json",
-      "size_bytes": 253799,
-      "sha256": "48c38e8b836f1e33cb27f9cf7ba21546ad9681410cdab0a3a797ddd666b031cb",
+      "size_bytes": 253798,
+      "sha256": "792b6c13fd368f9c680551944f3b8f9fd60b70eb5a8f110fd81e800c24e09a4d",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_029445794",
@@ -109,12 +109,11 @@
     {
       "number": 7,
       "path": "data/t3/2026-12-25/batch-0007.json",
-      "size_bytes": 284562,
-      "sha256": "25707b45c16466014aa96f2ad4d0bd8a4881dc06df02388b33f02d97e6aa1363",
-      "fixture_count": 5,
+      "size_bytes": 225520,
+      "sha256": "e671674960b680dd9c9e3f38bd3ffa19cd0ceb2efd84b36c49cec813c02ba570",
+      "fixture_count": 4,
       "fixture_ids": [
         "mt_467050277",
-        "mt_024181542",
         "mt_512878928",
         "mt_981323770",
         "mt_468484056"
