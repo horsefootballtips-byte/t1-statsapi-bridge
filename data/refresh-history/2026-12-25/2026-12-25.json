@@ -1,0 +1,51 @@
+{
+  "schema": "T5_DAILY_REFRESH_DIFF_V1",
+  "operating_date": "2026-12-25",
+  "refreshed_at_utc": "2026-12-25T08:17:53.461Z",
+  "previous_generated_at_utc": "2026-12-24T08:02:01.062Z",
+  "current_generated_at_utc": "2026-12-25T08:17:53.320Z",
+  "previous_source_sha256": "30d42ece6f53106b8c10c849e73087bfa61a9c3c5d82b301147c0faac1920a2d",
+  "current_source_sha256": "097721664241889a34f97699b0808f55a00e2f0b74c7069e6a2914ca4fc3f1d7",
+  "previous_fixture_count": 34,
+  "current_fixture_count": 33,
+  "added_fixture_ids": [],
+  "removed_fixture_ids": [
+    "mt_513229692"
+  ],
+  "changed_fixture_ids": [
+    "mt_513229654",
+    "mt_730996172",
+    "mt_372884524",
+    "mt_156161954",
+    "mt_461616816",
+    "mt_207272553",
+    "mt_643212039",
+    "mt_468484056"
+  ],
+  "changed_enrichment_ids": [
+    "mt_513229654",
+    "mt_730996172",
+    "mt_372884524",
+    "mt_156161954",
+    "mt_461616816",
+    "mt_207272553",
+    "mt_643212039",
+    "mt_468484056"
+  ],
+  "missing_odds_ids": [
+    "mt_514624121",
+    "mt_513229654",
+    "mt_730996172",
+    "mt_896557268",
+    "mt_372884524",
+    "mt_461772918",
+    "mt_645330899",
+    "mt_156161954",
+    "mt_461616816",
+    "mt_513825184",
+    "mt_207272553",
+    "mt_643212039",
+    "mt_468484056"
+  ],
+  "unresolved_diagnostics_count": 0
+}
