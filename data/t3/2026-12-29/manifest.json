@@ -6,13 +6,13 @@
   "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
   "source_snapshot": {
     "path": "data/2026-12-29.json",
-    "size_bytes": 9518195,
-    "sha256": "dfbfb19046f136315fd84b5bfd11b2f5e436543b5b478a9a69b2440a9cff3f26"
+    "size_bytes": 9586955,
+    "sha256": "20d28122c3182c07de3999c60b10d7b677a4ba44a5256f30d2ac7f9b5e0affa8"
   },
-  "source_fixtures": 86,
-  "source_enriched": 86,
-  "published_fixtures": 86,
-  "fixture_count": 86,
+  "source_fixtures": 87,
+  "source_enriched": 87,
+  "published_fixtures": 87,
+  "fixture_count": 87,
   "batch_count": 19,
   "max_batch_bytes": 420000,
   "player_evidence": {
@@ -161,8 +161,8 @@
     {
       "number": 11,
       "path": "data/t3/2026-12-29/batch-0011.json",
-      "size_bytes": 377114,
-      "sha256": "fe86c828253cd0d8baffa2f393ac22056e0fc9de215bd94f2da989a025cecf23",
+      "size_bytes": 377113,
+      "sha256": "115489f293a79d86c4bc159eb78b9c3ac4d3ae30015e06f1cef9b97876fa0bb5",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_155834860",
@@ -188,8 +188,8 @@
     {
       "number": 13,
       "path": "data/t3/2026-12-29/batch-0013.json",
-      "size_bytes": 403639,
-      "sha256": "88e85b51b8b9accafab87f8fa85f5f851ca2265647ccb6ab94da8862fb0184aa",
+      "size_bytes": 403638,
+      "sha256": "590855cb74313ebfb7f9af9119b5906d65910106936f0a1ca1285bcbea320eba",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_200197727",
@@ -202,8 +202,8 @@
     {
       "number": 14,
       "path": "data/t3/2026-12-29/batch-0014.json",
-      "size_bytes": 360953,
-      "sha256": "cb4eb76d59dcb3fc6c5b142cc2cf1af6a43b4dd590844fb7bc6b10c97fa2f3da",
+      "size_bytes": 360950,
+      "sha256": "011c791fbf3254801f803558dcc1c0fd96d11d8b639bceb810467ba569d4eecc",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_023973150",
@@ -216,8 +216,8 @@
     {
       "number": 15,
       "path": "data/t3/2026-12-29/batch-0015.json",
-      "size_bytes": 251725,
-      "sha256": "a7745235912e3dae06c44db716f4fa4e3aaecf265c753fd6b0f0e33a26c1ef81",
+      "size_bytes": 251720,
+      "sha256": "8fc137c50ebc7cd18a69aceaa26d2d3992ee34ce3ee4ed67cfcca5da6c39cf23",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_157008419",
@@ -230,8 +230,8 @@
     {
       "number": 16,
       "path": "data/t3/2026-12-29/batch-0016.json",
-      "size_bytes": 236697,
-      "sha256": "04d62f96264355638527af5fbdf3fd65f4e66fd99e3066c3a2abaa420095bdd8",
+      "size_bytes": 236694,
+      "sha256": "aca10c27a015f5dab5c7883bba139f158423fe93f9528531dfe4b51e945827ce",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_645330855",
@@ -244,8 +244,8 @@
     {
       "number": 17,
       "path": "data/t3/2026-12-29/batch-0017.json",
-      "size_bytes": 285060,
-      "sha256": "81f97334d2ddbd26fc7b5c087bb58beeacd3af7870fa15b24a0abc10ced80fb7",
+      "size_bytes": 285056,
+      "sha256": "09d8c176546d74e16acfcb7d03d7c99e45b8cd2a69df9c963de4b075e24ccb79",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_461772987",
@@ -258,24 +258,25 @@
     {
       "number": 18,
       "path": "data/t3/2026-12-29/batch-0018.json",
-      "size_bytes": 349701,
-      "sha256": "d7be38f1fe52d68f8e536c564bd40518cede6f4cda68a18e5092395d404c6b97",
+      "size_bytes": 361842,
+      "sha256": "559490db5fb13d70f1a07a8e6bbb165dca32b45aee6614a34686152e72dd98a8",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_156167767",
         "mt_513165711",
         "mt_208330257",
-        "mt_029270824",
-        "mt_157445190"
+        "mt_643212095",
+        "mt_029270824"
       ]
     },
     {
       "number": 19,
       "path": "data/t3/2026-12-29/batch-0019.json",
-      "size_bytes": 86962,
-      "sha256": "24827189b66c520f2a1a3515737f0b19c766c47d24566b0d8bd31bcf42b48be9",
-      "fixture_count": 1,
+      "size_bytes": 137910,
+      "sha256": "16eeb0b11c70a6041da4428b2857b69069e30ec7ca73040468be707c33cc50a3",
+      "fixture_count": 2,
       "fixture_ids": [
+        "mt_157445190",
         "mt_981666491"
       ]
     }

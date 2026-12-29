@@ -1,0 +1,53 @@
+{
+  "schema": "T5_T3_SHARDED_MANIFEST_V1",
+  "operating_date": "2026-12-31",
+  "state": "COMPLETE",
+  "T3_READY": true,
+  "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
+  "source_snapshot": {
+    "path": "data/2026-12-31.json",
+    "size_bytes": 1011876,
+    "sha256": "3b6ffb3f171c19df4ac477a010c1fe03846972ec995aa920a0e4dcfaeaa2bed0"
+  },
+  "source_fixtures": 9,
+  "source_enriched": 9,
+  "published_fixtures": 9,
+  "fixture_count": 9,
+  "batch_count": 2,
+  "max_batch_bytes": 420000,
+  "player_evidence": {
+    "state": "NOT_AVAILABLE",
+    "path": null,
+    "match_ids": []
+  },
+  "evidence_policy": "Source facts preserved in compact bounded form; original full snapshot available for forensic readback. Never infer missing facts.",
+  "batch_files": [
+    {
+      "number": 1,
+      "path": "data/t3/2026-12-31/batch-0001.json",
+      "size_bytes": 377339,
+      "sha256": "474b3c38efc9ac6eb4515f990b4c9c00a14314b36584aafb57b0372b212a3509",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_735765993",
+        "mt_735015479",
+        "mt_468428789",
+        "mt_890620389",
+        "mt_982939371"
+      ]
+    },
+    {
+      "number": 2,
+      "path": "data/t3/2026-12-31/batch-0002.json",
+      "size_bytes": 290769,
+      "sha256": "6ca98b741b3853e6401f3e6e9300cd3081f026acdb5ea4783b3e826a1e93d5d7",
+      "fixture_count": 4,
+      "fixture_ids": [
+        "mt_513785752",
+        "mt_513793865",
+        "mt_150333830",
+        "mt_730531269"
+      ]
+    }
+  ]
+}
