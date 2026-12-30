@@ -1,0 +1,33 @@
+{
+  "schema": "T5_DAILY_REFRESH_DIFF_V1",
+  "operating_date": "2026-12-31",
+  "refreshed_at_utc": "2026-12-30T12:58:35.099Z",
+  "previous_generated_at_utc": "2026-12-29T08:58:12.198Z",
+  "current_generated_at_utc": "2026-12-30T12:58:35.063Z",
+  "previous_source_sha256": "3b6ffb3f171c19df4ac477a010c1fe03846972ec995aa920a0e4dcfaeaa2bed0",
+  "current_source_sha256": "7ab66f797d3bbcfdf26e12c144d3cd29d9c8dbbcb42e0d8712bdee79f9609757",
+  "previous_fixture_count": 9,
+  "current_fixture_count": 11,
+  "added_fixture_ids": [
+    "mt_984809687",
+    "mt_512878941"
+  ],
+  "removed_fixture_ids": [],
+  "changed_fixture_ids": [
+    "mt_890620389",
+    "mt_513785752",
+    "mt_513793865"
+  ],
+  "changed_enrichment_ids": [
+    "mt_890620389",
+    "mt_513785752",
+    "mt_513793865"
+  ],
+  "missing_odds_ids": [
+    "mt_735015479",
+    "mt_890620389",
+    "mt_513785752",
+    "mt_513793865"
+  ],
+  "unresolved_diagnostics_count": 0
+}
