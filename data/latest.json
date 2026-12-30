@@ -1,39 +1,16 @@
 {
   "schema": "T5_STATSAPI_GITHUB_INDEX_V5",
-  "generated_at_utc": "2026-12-29T13:41:20.255Z",
-  "base_operating_date": "2026-12-29",
+  "generated_at_utc": "2026-12-30T08:52:24.113Z",
+  "base_operating_date": "2026-12-30",
   "state": "COMPLETE",
   "outputs": [
-    {
-      "operating_date": "2026-12-29",
-      "filename": "data/2026-12-29.json",
-      "fixture_count": 87,
-      "enriched_count": 87,
-      "state": "COMPLETE",
-      "validation": {
-        "schema_ok": true,
-        "operating_date_ok": true,
-        "snapshot_state_ok": true,
-        "expected_fixture_count": 87,
-        "actual_fixture_count": 87,
-        "expected_enriched_count": 87,
-        "actual_enriched_count": 87,
-        "incomplete_enriched_count": 0,
-        "unique_fixture_count": 87,
-        "unique_enriched_count": 87,
-        "missing_team_count": 0,
-        "orphan_enriched_count": 0,
-        "byte_size": 9586955,
-        "sha256": "20d28122c3182c07de3999c60b10d7b677a4ba44a5256f30d2ac7f9b5e0affa8",
-        "state": "VALIDATED"
-      }
-    },
     {
       "operating_date": "2026-12-30",
       "filename": "data/2026-12-30.json",
       "fixture_count": 58,
       "enriched_count": 58,
       "state": "COMPLETE",
+      "source_reuse": "UNCHANGED_MATERIAL_FIXTURE_IDENTITIES",
       "validation": {
         "schema_ok": true,
         "operating_date_ok": true,
@@ -58,6 +35,7 @@
       "fixture_count": 9,
       "enriched_count": 9,
       "state": "COMPLETE",
+      "source_reuse": "UNCHANGED_MATERIAL_FIXTURE_IDENTITIES",
       "validation": {
         "schema_ok": true,
         "operating_date_ok": true,
@@ -73,6 +51,30 @@
         "orphan_enriched_count": 0,
         "byte_size": 1011876,
         "sha256": "3b6ffb3f171c19df4ac477a010c1fe03846972ec995aa920a0e4dcfaeaa2bed0",
+        "state": "VALIDATED"
+      }
+    },
+    {
+      "operating_date": "2027-01-01",
+      "filename": "data/2027-01-01.json",
+      "fixture_count": 41,
+      "enriched_count": 41,
+      "state": "COMPLETE",
+      "validation": {
+        "schema_ok": true,
+        "operating_date_ok": true,
+        "snapshot_state_ok": true,
+        "expected_fixture_count": 41,
+        "actual_fixture_count": 41,
+        "expected_enriched_count": 41,
+        "actual_enriched_count": 41,
+        "incomplete_enriched_count": 0,
+        "unique_fixture_count": 41,
+        "unique_enriched_count": 41,
+        "missing_team_count": 0,
+        "orphan_enriched_count": 0,
+        "byte_size": 5846899,
+        "sha256": "110a9b5b6f1b1499d27b52b8ff39615e482b336705fca6aff4b7f810ebf38216",
         "state": "VALIDATED"
       }
     }
