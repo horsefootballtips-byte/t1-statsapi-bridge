@@ -1,0 +1,148 @@
+{
+  "schema": "T5_T3_SHARDED_MANIFEST_V1",
+  "operating_date": "2027-01-01",
+  "state": "COMPLETE",
+  "T3_READY": true,
+  "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
+  "source_snapshot": {
+    "path": "data/2027-01-01.json",
+    "size_bytes": 5846899,
+    "sha256": "110a9b5b6f1b1499d27b52b8ff39615e482b336705fca6aff4b7f810ebf38216"
+  },
+  "source_fixtures": 41,
+  "source_enriched": 41,
+  "published_fixtures": 41,
+  "fixture_count": 41,
+  "batch_count": 9,
+  "max_batch_bytes": 420000,
+  "player_evidence": {
+    "state": "NOT_AVAILABLE",
+    "path": null,
+    "match_ids": []
+  },
+  "evidence_policy": "Source facts preserved in compact bounded form; original full snapshot available for forensic readback. Never infer missing facts.",
+  "batch_files": [
+    {
+      "number": 1,
+      "path": "data/t3/2027-01-01/batch-0001.json",
+      "size_bytes": 379061,
+      "sha256": "e31265cbd7cef61828774ea2c29288be7833e7d2d4911294723a7291a936755f",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_511976935",
+        "mt_899703897",
+        "mt_468424251",
+        "mt_733601465",
+        "mt_899762375"
+      ]
+    },
+    {
+      "number": 2,
+      "path": "data/t3/2027-01-01/batch-0002.json",
+      "size_bytes": 353776,
+      "sha256": "b5851279757f518782a52c4a584b12d91e83a0d195b51ff856562395195613ff",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_466219025",
+        "mt_022597157",
+        "mt_200183588",
+        "mt_733601409",
+        "mt_377425626"
+      ]
+    },
+    {
+      "number": 3,
+      "path": "data/t3/2027-01-01/batch-0003.json",
+      "size_bytes": 354585,
+      "sha256": "65ac394480f1605e9e57d36c6ff333ad3d6c5e92a20113ab01f66bbbac7e46fd",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_644058251",
+        "mt_466219019",
+        "mt_022597130",
+        "mt_899708008",
+        "mt_377413114"
+      ]
+    },
+    {
+      "number": 4,
+      "path": "data/t3/2027-01-01/batch-0004.json",
+      "size_bytes": 364986,
+      "sha256": "5d701f615fc068ab00f1eecd3e8a406ca33659b1165a6113d1b85eef4d686f8d",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_022530334",
+        "mt_200172779",
+        "mt_644096939",
+        "mt_466284877",
+        "mt_511945428"
+      ]
+    },
+    {
+      "number": 5,
+      "path": "data/t3/2027-01-01/batch-0005.json",
+      "size_bytes": 375163,
+      "sha256": "8f2e6b9d2238166e0cd8ee87d1e111a49d3200d57eb9bef6921d6522506280f3",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_988329216",
+        "mt_200172763",
+        "mt_377416345",
+        "mt_466280412",
+        "mt_155869179"
+      ]
+    },
+    {
+      "number": 6,
+      "path": "data/t3/2027-01-01/batch-0006.json",
+      "size_bytes": 377347,
+      "sha256": "76ad1b6b97848985ab032c3a40c8ab8a1c985db6466850645f62ce0a52b134bf",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_377416313",
+        "mt_022531033",
+        "mt_200175275",
+        "mt_466280478",
+        "mt_200175269"
+      ]
+    },
+    {
+      "number": 7,
+      "path": "data/t3/2027-01-01/batch-0007.json",
+      "size_bytes": 344904,
+      "sha256": "57ae37553f83a81b0f4f8f421a0700109aeebad7307c2416bfdf6e3a14682f7b",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_466280467",
+        "mt_988327986",
+        "mt_023053497",
+        "mt_984801321",
+        "mt_156746916"
+      ]
+    },
+    {
+      "number": 8,
+      "path": "data/t3/2027-01-01/batch-0008.json",
+      "size_bytes": 370663,
+      "sha256": "2a7d9489a5ef7a4f03d24029f933a6cbe86e98f35969191ab8a8e8ff2ec32381",
+      "fixture_count": 5,
+      "fixture_ids": [
+        "mt_207217681",
+        "mt_730319652",
+        "mt_899703858",
+        "mt_895444724",
+        "mt_372176300"
+      ]
+    },
+    {
+      "number": 9,
+      "path": "data/t3/2027-01-01/batch-0009.json",
+      "size_bytes": 86840,
+      "sha256": "6e62fb2c8894a0ebf00442aa9b92351ff60e28283a4f15427157447a2cdae01d",
+      "fixture_count": 1,
+      "fixture_ids": [
+        "mt_378000455"
+      ]
+    }
+  ]
+}
