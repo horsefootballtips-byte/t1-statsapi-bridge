@@ -6,14 +6,14 @@
   "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
   "source_snapshot": {
     "path": "data/2026-12-30.json",
-    "size_bytes": 7702881,
-    "sha256": "c6317b701a72a274d8c4079051a6d8feca314f3839e9c3a53e64215aef5b0b50"
+    "size_bytes": 7565938,
+    "sha256": "6de1f1fc824a13dd2f5208f011db039390073d530095c02f777c613a4d02f698"
   },
-  "source_fixtures": 58,
-  "source_enriched": 58,
-  "published_fixtures": 58,
-  "fixture_count": 58,
-  "batch_count": 13,
+  "source_fixtures": 56,
+  "source_enriched": 56,
+  "published_fixtures": 56,
+  "fixture_count": 56,
+  "batch_count": 12,
   "max_batch_bytes": 420000,
   "player_evidence": {
     "state": "REJECTED",
@@ -106,8 +106,8 @@
     {
       "number": 7,
       "path": "data/t3/2026-12-30/batch-0007.json",
-      "size_bytes": 347181,
-      "sha256": "31b919f3f6bbb22239903c29ee2756074bcd796b4b69220a1e95ed1ffce079b0",
+      "size_bytes": 347179,
+      "sha256": "3e7b236bf4a5c3117c40f5ec1f8a1a5e8e8a2a7d0ab5bdf584131098a9637307",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_984724141",
@@ -120,8 +120,8 @@
     {
       "number": 8,
       "path": "data/t3/2026-12-30/batch-0008.json",
-      "size_bytes": 252280,
-      "sha256": "9461679e4ddd00602df9bdfa79eee81c62a673252c9d769b5d48af1739ae9c09",
+      "size_bytes": 252277,
+      "sha256": "c501ae0ccc3430a05c178d32ec67ee5fc1a50cf95f0f9dc18fc518cbfeba0ca9",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_984196808",
@@ -134,8 +134,8 @@
     {
       "number": 9,
       "path": "data/t3/2026-12-30/batch-0009.json",
-      "size_bytes": 259715,
-      "sha256": "6f8df2c5c850a2765626bf0fc02a3f20dc4f4ddf75e5deb115343d29e0608ad2",
+      "size_bytes": 259713,
+      "sha256": "a335fa1ab5762e7f81ee9a35cfbe2b5fc91ca06140d7c583ad069efeacfe0f78",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_461725407",
@@ -148,52 +148,41 @@
     {
       "number": 10,
       "path": "data/t3/2026-12-30/batch-0010.json",
-      "size_bytes": 366339,
-      "sha256": "3cfb651947e0837cc895f0684d4e17e20b447515984deca5124a556251ef45b6",
+      "size_bytes": 344868,
+      "sha256": "961ed57f86854a5947b09f8f0bf494e90dbb585265f2a03469b896f63e149c44",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_649695554",
         "mt_023039998",
-        "mt_984809687",
         "mt_378606414",
-        "mt_467050288"
+        "mt_467050288",
+        "mt_024181534"
       ]
     },
     {
       "number": 11,
       "path": "data/t3/2026-12-30/batch-0011.json",
-      "size_bytes": 288368,
-      "sha256": "d4eec5e752dc40b5efd38b220de993a5d7ff656b8ade46027b77980df22909ab",
+      "size_bytes": 288873,
+      "sha256": "1757c7cb867468c961000d8c16ae6c893a867b5fda4365ddc6dc782768c4764d",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_024181534",
-        "mt_512878941",
         "mt_981767327",
         "mt_206595179",
-        "mt_150939864"
+        "mt_150939864",
+        "mt_739424697",
+        "mt_895343757"
       ]
     },
     {
       "number": 12,
       "path": "data/t3/2026-12-30/batch-0012.json",
-      "size_bytes": 328135,
-      "sha256": "973183cd4629fb1d9552329f8f04b5f28b1602d10f093a92cccda5319367b53b",
+      "size_bytes": 380928,
+      "sha256": "7d62aaca236256b9638f40e0c35fe8a4fdc88753579aaa8e0dbce92ebf5c927d",
       "fixture_count": 5,
       "fixture_ids": [
-        "mt_739424697",
-        "mt_895343757",
         "mt_208032909",
         "mt_150805655",
-        "mt_649842548"
-      ]
-    },
-    {
-      "number": 13,
-      "path": "data/t3/2026-12-30/batch-0013.json",
-      "size_bytes": 167784,
-      "sha256": "95c445100871b2f34b1ce04105bd290e6b7dad492eb14c0def783f103e8ae79c",
-      "fixture_count": 2,
-      "fixture_ids": [
+        "mt_649842548",
         "mt_378027682",
         "mt_024888909"
       ]

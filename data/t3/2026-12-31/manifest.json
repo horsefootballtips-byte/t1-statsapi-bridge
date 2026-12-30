@@ -6,14 +6,14 @@
   "source_schema": "T5_STATSAPI_GITHUB_SNAPSHOT_V4",
   "source_snapshot": {
     "path": "data/2026-12-31.json",
-    "size_bytes": 1011876,
-    "sha256": "3b6ffb3f171c19df4ac477a010c1fe03846972ec995aa920a0e4dcfaeaa2bed0"
+    "size_bytes": 1225482,
+    "sha256": "7ab66f797d3bbcfdf26e12c144d3cd29d9c8dbbcb42e0d8712bdee79f9609757"
   },
-  "source_fixtures": 9,
-  "source_enriched": 9,
-  "published_fixtures": 9,
-  "fixture_count": 9,
-  "batch_count": 2,
+  "source_fixtures": 11,
+  "source_enriched": 11,
+  "published_fixtures": 11,
+  "fixture_count": 11,
+  "batch_count": 3,
   "max_batch_bytes": 420000,
   "player_evidence": {
     "state": "NOT_AVAILABLE",
@@ -25,8 +25,8 @@
     {
       "number": 1,
       "path": "data/t3/2026-12-31/batch-0001.json",
-      "size_bytes": 377339,
-      "sha256": "474b3c38efc9ac6eb4515f990b4c9c00a14314b36584aafb57b0372b212a3509",
+      "size_bytes": 377338,
+      "sha256": "9118b98a6f05e04d77798f571d193b70515203e5a82cfd2df8182519b18ce331",
       "fixture_count": 5,
       "fixture_ids": [
         "mt_735765993",
@@ -39,13 +39,24 @@
     {
       "number": 2,
       "path": "data/t3/2026-12-31/batch-0002.json",
-      "size_bytes": 290769,
-      "sha256": "6ca98b741b3853e6401f3e6e9300cd3081f026acdb5ea4783b3e826a1e93d5d7",
-      "fixture_count": 4,
+      "size_bytes": 368393,
+      "sha256": "463326aa5c447134455924afc1df0698e0a6353cf3e786d162494d22fbeb64fe",
+      "fixture_count": 5,
       "fixture_ids": [
         "mt_513785752",
+        "mt_984809687",
+        "mt_512878941",
         "mt_513793865",
-        "mt_150333830",
+        "mt_150333830"
+      ]
+    },
+    {
+      "number": 3,
+      "path": "data/t3/2026-12-31/batch-0003.json",
+      "size_bytes": 69388,
+      "sha256": "57c40d5ce01ff191204ded06dd0b00a036d28171eba45bd21527a2cddbd8b686",
+      "fixture_count": 1,
+      "fixture_ids": [
         "mt_730531269"
       ]
     }
